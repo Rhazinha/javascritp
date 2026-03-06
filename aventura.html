@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura pelo Mundo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <main>
+        <!-- Introdução -->
+        <div class="passo ativo" id="passo-0">
+            <h1>Aventura pelo Mundo</h1>
+            <p>Você está pronto para explorar o mundo. A primeira parada é sua escolha! Para onde você quer ir?</p>
+            <button class="btn-proximo" data-proximo="1">Paris, França</button>
+            <button class="btn-proximo" data-proximo="2">Rio de Janeiro, Brasil</button>
+            <button class="btn-proximo" data-proximo="3">Tokyo, Japão</button>
+        </div>
+
+        <!-- Paris -->
+        <div class="passo" id="passo-1">
+            <h1>Paris, França</h1>
+            <p>Você chega em Paris, a cidade das luzes. Ao andar pelas ruas, você pode ver a Torre Eiffel ao fundo. O que você gostaria de fazer?</p>
+            <button class="btn-proximo" data-proximo="4">Visitar a Torre Eiffel</button>
+            <button class="btn-proximo" data-proximo="5">Passear pelo Museu do Louvre</button>
+            <button class="btn-voltar" data-voltar="0">Voltar ao início</button>
+        </div>
+
+        <!-- Rio de Janeiro -->
+        <div class="passo" id="passo-2">
+            <h1>Rio de Janeiro, Brasil</h1>
+            <p>Você chega ao Rio de Janeiro e é recebido pelas belas praias e o Cristo Redentor. Onde você gostaria de ir primeiro?</p>
+            <button class="btn-proximo" data-proximo="6">Visitar o Cristo Redentor</button>
+            <button class="btn-proximo" data-proximo="7">Passear pelas praias de Copacabana</button>
+            <button class="btn-voltar" data-voltar="0">Voltar ao início</button>
+        </div>
+
+        <!-- Tokyo -->
+        <div class="passo" id="passo-3">
+            <h1>Tokyo, Japão</h1>
+            <p>Você chega a Tokyo e é cercado por arranha-céus e templos antigos. O que você quer fazer agora?</p>
+            <button class="btn-proximo" data-proximo="8">Visitar o Templo Senso-ji</button>
+            <button class="btn-proximo" data-proximo="9">Passear pelo bairro de Shibuya</button>
+            <button class="btn-voltar" data-voltar="0">Voltar ao início</button>
+        </div>
+
+        <!-- Passos subsequentes -->
+        <div class="passo" id="passo-4">
+            <h1>Visita à Torre Eiffel</h1>
+            <p>Você sobe até o topo da Torre Eiffel e tem uma vista deslumbrante de Paris. Você se sente nas nuvens!</p>
+            <button class="btn-voltar" data-voltar="1">Voltar a Paris</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <h1>Passeio no Museu do Louvre</h1>
+            <p>Você explora as incríveis coleções de arte no Louvre. Picasso, Da Vinci e outros grandes artistas estão aqui. Uma experiência inesquecível!</p>
+            <button class="btn-voltar" data-voltar="1">Voltar a Paris</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <h1>Visita ao Cristo Redentor</h1>
+            <p>Você chega ao topo do Cristo Redentor e se maravilha com a vista panorâmica da cidade. O Rio de Janeiro é realmente incrível!</p>
+            <button class="btn-voltar" data-voltar="2">Voltar ao Rio</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <h1>Passeio pelas praias de Copacabana</h1>
+            <p>Você passeia pela famosa praia de Copacabana, aproveitando o sol e a vista do mar. Que lugar maravilhoso!</p>
+            <button class="btn-voltar" data-voltar="2">Voltar ao Rio</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <h1>Visita ao Templo Senso-ji</h1>
+            <p>Você visita o Templo Senso-ji, um dos locais mais sagrados de Tokyo. A arquitetura é impressionante!</p>
+            <button class="btn-voltar" data-voltar="3">Voltar a Tokyo</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <h1>Passeio pelo bairro de Shibuya</h1>
+            <p>Você passeia por Shibuya, um dos bairros mais movimentados de Tokyo, com luzes de neon e uma energia única!</p>
+            <button class="btn-voltar" data-voltar="3">Voltar a Tokyo</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
